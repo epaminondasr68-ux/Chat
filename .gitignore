@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dengue: Prevenção e Cuidados</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f8ff;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+        header {
+            background-color: #ff6347;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+        }
+        main {
+            padding: 20px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        section {
+            margin-bottom: 30px;
+        }
+        h2 {
+            color: #ff4500;
+        }
+        ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        ul li {
+            margin-bottom: 10px;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+        }
+        .emoji {
+            font-size: 1.2em;
+            margin-right: 8px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Dengue: Prevenção e Cuidados 🦟</h1>
+    </header>
+    <main>
+        <section>
+            <h2>O que é a Dengue? 🦠</h2>
+            <p>A dengue é uma doença causada por um vírus transmitido pelo mosquito <strong>Aedes aegypti</strong> 🦟, muito comum em regiões tropicais e subtropicais, como o Brasil 🇧🇷. O mosquito se reproduz em água parada 💧, como pneus, garrafas e vasos de plantas 🌱.</p>
+        </section>
+        <section>
+            <h2>Sintomas da Dengue 🤒</h2>
+            <ul>
+                <li><span class="emoji">🔥</span> Febre alta</li>
+                <li><span class="emoji">🤕</span> Dor de cabeça e atrás dos olhos 👀</li>
+                <li><span class="emoji">💥</span> Dores no corpo e articulações</li>
+                <li><span class="emoji">😴</span> Cansaço intenso</li>
+                <li><span class="emoji">🤢</span> Náuseas</li>
+                <li><span class="emoji">🔴</span> Manchas vermelhas na pele</li>
+            </ul>
+        </section>
+        <section>
+            <h2>Prevenção 🚫🦟</h2>
+            <p>A melhor forma de combater a dengue é eliminar os focos do mosquito:</p>
+            <ul>
+                <li>Não deixar água parada 💧</li>
+                <li>Limpar caixas d’água e vasos regularmente 🧹</li>
+                <li>Usar repelentes e mosquiteiros 🛡️</li>
+                <li>Colaborar com a comunidade para manter o ambiente limpo 🏘️</li>
+            </ul>
+        </section>
+        <section>
+            <h2>Cuidados e Tratamento 👩‍⚕️</h2>
+            <p>Não existe remédio específico para eliminar o vírus 💊❌. O tratamento consiste em:</p>
+            <ul>
+                <li>Repouso 🛌</li>
+                <li>Ingestão de líquidos 🥤</li>
+                <li>Acompanhamento médico 👨‍⚕️</li>
+            </ul>
+        </section>
+    </main>
+    <footer>
+        <p>© 2026 Saúde e Prevenção | Proteja-se da Dengue ❤️</p>
+    </footer>
+</body>
+</html>
